@@ -1,0 +1,29 @@
+blueprint:
+  name: Devices Monitor - Send report
+  description: Отправка отчёта через сервис devices_monitor.send_report
+  domain: automation
+  input:
+    time_report:
+      name: Время отчёта
+      selector:
+        time: {}
+    target:
+      name: Цель
+      default: both
+      selector:
+        select:
+          options:
+            - switches
+            - sensors
+            - both
+
+trigger:
+  - platform: time
+    at: !input time_report
+
+action:
+  - service: devices_monitor.send_report
+    data:
+      target: !input target
+
+mode: single

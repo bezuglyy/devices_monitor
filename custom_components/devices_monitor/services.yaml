@@ -1,0 +1,22 @@
+send_report:
+  name: Отправить отчёт
+  description: Отправляет отчёт по мониторингу устройств.
+  fields:
+    target:
+      name: Цель
+      description: Что включить в отчёт.
+      example: both
+      selector:
+        select:
+          options:
+            - switches
+            - sensors
+            - both
+
+test_switches_notify:
+  name: Тест уведомлений выключателей
+  description: Отправляет тестовое уведомление для switch/light.
+
+test_sensors_notify:
+  name: Тест уведомлений сенсоров
+  description: Отправляет тестовое уведомление для binary_sensor и тревог.

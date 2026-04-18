@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Device Monitor",
+        "description": "Basic integration settings. The rest can be configured from entry options."
+      }
+    },
+    "error": {
+      "invalid_json": "Invalid JSON"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Device Monitor options",
+        "description": "Set entities, notification services, Telegram chat ID, templates, and cooldown."
+      }
+    },
+    "error": {
+      "invalid_json": "Invalid JSON"
+    }
+  }
+}

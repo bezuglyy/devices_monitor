@@ -1,0 +1,17 @@
+{
+  "domain": "devices_monitor",
+  "name": "Монитор устройств",
+  "version": "1.3.3",
+  "documentation": "https://github.com/bezuglyy/devices_monitor",
+  "issue_tracker": "https://github.com/bezuglyy/devices_monitor/issues",
+  "requirements": [],
+  "codeowners": [
+    "@bezuglyy"
+  ],
+  "config_flow": true,
+  "iot_class": "local_push",
+  "integration_type": "service",
+  "loggers": [
+    "custom_components.devices_monitor"
+  ]
+}
