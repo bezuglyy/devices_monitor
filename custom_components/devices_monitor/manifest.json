@@ -13,5 +13,6 @@
   "integration_type": "service",
   "loggers": [
     "custom_components.devices_monitor"
-  ]
+  ],
+  "icon": "mdi:cellphone"
 }
