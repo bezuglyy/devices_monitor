@@ -1,9 +1,6 @@
 {
-  "name": "Devices Monitor",
+  "name": "Монитор устройств",
   "content_in_root": false,
-  "country": "RU",
-  "homeassistant": "2026.3.0",
   "render_readme": true,
-  "zip_release": false,
-  "filename": "devices_monitor_github_full_v1.3.1.zip"
+  "homeassistant": "2025.1.0"
 }
